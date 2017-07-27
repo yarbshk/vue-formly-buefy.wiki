@@ -1,21 +1,36 @@
 Welcome to the vue-formly-buefy wiki and right away to the cause!
 
 ## Introduction
-The straightforward and intuitive understandable plugin's API allows you to get quick access to the wide specter of the Buefy opportunities and features. All what you need in most cases it just type several keywords for a form configuration. Even if you задумав грандіозні речі ти можеш реалізувати їх за допомогою custom templates. 
+The straightforward and intuitive understandable plugin's API allows you to get quick access to the wide specter of the Buefy opportunities and features. All what you need in most cases it just type several keywords for a form configuration. Even if you have conceived tricky things it's possible to implement it via [Formly custom layouts](https://matt-sanders.gitbooks.io/vue-formly/content/v/2.0/how_to_use/advanced_form_layouts.html). 
 
 There are a few common features that help to quick and easily config your forms:
 - **native attributes:** the standard configuration way;
 - **custom attributes:** to config specific component features;
 - **behavior management:** choose your own route;
-- **events handling:** follow for every .
+- **events handling:** keep track of all the user actions.
 
-Out of the box it contains a standard Buefy form control's wrapper (Field). You can create your own one if you need.
+Moreover it contains a standard Buefy form control's wrapper (Field) out of the box. You can create your own one if you need!
 
-## The filling
+## The filling: Form controls
+Check which Buefy features are accessible out of the box. **Pay attention** that ALL unsupported Buefy features you can realize via [custom Formly layouts](https://matt-sanders.gitbooks.io/vue-formly/content/v/2.0/how_to_use/advanced_form_layouts.html). 
 
+All form controls marked with "*" sign can extend its functionality via Field wrapper.
 
-### Input
-Key component of any form. Supports all [**HTML native input types**](https://developer.mozilla.org/en/docs/Web/HTML/Element/input#Form_<input>_types) + [**textarea**](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea) and its attributes. Extends by Field wrapper.
+### Autocomplete *
+Custom data filter allowed.
+
+#### Buefy features
+Cover the following features:
+- [x] Object array.
+- [ ] Async with custom template.
+
+#### Reference
+Find out more descriptive information:
+- [vue-formly-buefy docs - Autocomplete]()
+- [Buefy docs - Autocomplete](https://buefy.github.io/#/documentation/autocomplete).
+
+### Input *
+Includes all [**HTML native input types**](https://developer.mozilla.org/en/docs/Web/HTML/Element/input#Form_<input>_types) + [**textarea**](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea) and its attributes.
 
 #### Buefy features
 Cover all of the following features:
@@ -29,3 +44,79 @@ Cover all of the following features:
 Find out more descriptive information:
 - [vue-formly-buefy docs - Input]()
 - [Buefy docs - Input](https://buefy.github.io/#/documentation/input).
+
+### Checkbox
+A Checkbox Group support wrapping child elements by custom tag (e.g. `<div class="field"></div>`).
+
+#### Buefy features
+Cover all of the following features:
+- [x] Checkbox.
+- [x] Checkbox Group.
+
+#### Reference
+Find out more descriptive information:
+- [vue-formly-buefy docs - Checkbox]()
+- [Buefy docs - Checkbox](https://buefy.github.io/#/documentation/checkbox).
+
+### Radio
+A Radio support wrapping child elements by custom tag (e.g. `<div class="field"></div>`).
+
+#### Buefy features
+Cover all of the following features:
+- [x] Radio.
+- [x] Radio Button.
+- [x] Radio Group.
+
+#### Reference
+Find out more descriptive information:
+- [vue-formly-buefy docs - Radio]()
+- [Buefy docs - Radio](https://buefy.github.io/#/documentation/radio).
+
+### Select *
+Render a options list or optgroup.
+
+#### Buefy features
+Cover all of the following features:
+- [x] Icons.
+- [x] Selection.
+- [x] Sizes.
+
+#### Reference
+Find out more descriptive information:
+- [vue-formly-buefy docs - Select]()
+- [Buefy docs - Select](https://buefy.github.io/#/documentation/select).
+
+### Switch
+Switch between two opposing states.
+
+#### Buefy features
+Cover all of the following features:
+- [x] Sizes.
+
+#### Reference
+Find out more descriptive information:
+- [vue-formly-buefy docs - Switch]()
+- [Buefy docs - Switch](https://buefy.github.io/#/documentation/switch).
+
+## The filling: Wrappers
+### Field
+Extend functionality of the Select, Input and Autocomplete form components.
+
+#### Buefy features
+Cover the following features:
+- [x] Addons.
+- [ ] Groups.
+- [ ] Combining addons and groups.
+
+#### Reference
+Find out more descriptive information:
+- [vue-formly-buefy docs - Field]()
+- [Buefy docs - Field](https://buefy.github.io/#/documentation/field).
+
+## The filling: Plain controls
+Designed for Field controls ([see example](https://github.com/yarbshk/vue-formly-buefy#examples)). Use it simple cases only! It's recommend to create own component if you have a complex Field control (e.g. tricky dropdown or something similar) or build custom Formly layout.
+
+#### Plain controls components
+- Button.
+- Dropdown.
+- Span.
