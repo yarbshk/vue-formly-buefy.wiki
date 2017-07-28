@@ -99,6 +99,8 @@ Find out more descriptive information:
 - [Buefy docs - Switch](https://buefy.github.io/#/documentation/switch).
 
 ## The filling: Wrappers
+Wrappers are especially useful when you need to wrap some form controls too often. Be free to create own wrapper components to satisfy all of your project needs without excessive movements.
+
 ### Field
 Extend functionality of the Select, Input and Autocomplete form components.
 
@@ -114,7 +116,7 @@ Find out more descriptive information:
 - [Buefy docs - Field](https://buefy.github.io/#/documentation/field).
 
 ## The filling: Plain controls
-Designed for Field controls ([see example](https://github.com/yarbshk/vue-formly-buefy#examples)). Use it simple cases only! It's recommend to create own component if you have a complex Field control (e.g. tricky dropdown or something similar) or build custom Formly layout.
+Designed for Field controls ([see example](https://github.com/yarbshk/vue-formly-buefy#examples)). Use it in simple cases only! It's recommend to create own component if you have a complex Field control (e.g. tricky dropdown or something similar) or build custom Formly layout.
 
 #### Plain controls components
 - Button.
