@@ -17,7 +17,7 @@ Check which Buefy features are accessible out of the box. **Pay attention** that
 All form controls marked with "*" sign can extend its functionality via Field wrapper.
 
 ### Autocomplete *
-Custom data filter allowed.
+Extended input that provide suggestions while the user types. Custom data filter allowed.
 
 #### Buefy features
 Cover the following features:
@@ -46,12 +46,10 @@ Find out more descriptive information:
 - [Buefy docs - Input](https://buefy.github.io/#/documentation/input).
 
 ### Checkbox
-A Checkbox Group support wrapping child elements by custom tag (e.g. `<div class="field"></div>`).
-
 #### Buefy features
 Cover all of the following features:
 - [x] Checkbox.
-- [x] Checkbox Group.
+- [x] Checkbox Group (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`).
 
 #### Reference
 Find out more descriptive information:
@@ -59,11 +57,9 @@ Find out more descriptive information:
 - [Buefy docs - Checkbox](https://buefy.github.io/#/documentation/checkbox).
 
 ### Radio
-A Radio support wrapping child elements by custom tag (e.g. `<div class="field"></div>`).
-
 #### Buefy features
 Cover all of the following features:
-- [x] Radio.
+- [x] Radio (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`).
 - [x] Radio Button.
 - [x] Radio Group.
 
@@ -102,7 +98,7 @@ Find out more descriptive information:
 Wrappers are especially useful when you need to wrap some form controls too often. Be free to create own wrapper components to satisfy all of your project needs without excessive movements.
 
 ### Field
-Extend functionality of the Select, Input and Autocomplete form components.
+Extends functionality of the Select, Input and Autocomplete form components.
 
 #### Buefy features
 Cover the following features:
