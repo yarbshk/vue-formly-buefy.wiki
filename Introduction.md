@@ -1,21 +1,6 @@
 Welcome to the vue-formly-buefy wiki and right away to the cause!
 
-## Introduction
-The straightforward and intuitive understandable plugin's API allows you to get quick access to the wide specter of the Buefy opportunities and features. All what you need in most cases it just type several keywords for a form configuration. Even if you have conceived tricky things it's possible to implement it via [Formly custom layouts](https://matt-sanders.gitbooks.io/vue-formly/content/v/2.0/how_to_use/advanced_form_layouts.html). 
 
-There are a few common features that help to quick and easily config your forms:
-- **native attributes:** the standard configuration way;
-- **custom attributes:** to config specific component features;
-- **behavior management:** choose your own route;
-- **events handling:** keep track of all the user actions.
-
-There are the standard Buefy field wrapper (Field) out of the box. Moreover you can create your own one if you need! Are you intrigued? In that case, let's go!
-
-## In-depth review
-The functionality of the plugin conditionally can be divided on three parts:
-1. **Form components** (Autocomplete, Checkbox, Input, Radio, Select and Switch). Everything is simple here, it's components which get user input or interact with one by using standard UI form elements.
-2. **Field Wrappers** (Field). Components which wrap another components. Use it when you need to wrap the form components by a parent component with tricky opportunities too often. When the opportunities of the parent component are primitive it's recommended to use the standard wrapper (e.g. `{..., wrapper: '<div class="block"></div>',...}`).
-3. **Plain controls** (Span, Button and Dropdown). This helper components are using as controls of a form field. To better understanding [see example](https://github.com/yarbshk/vue-formly-buefy#examples).
 
 ## Basic usage
 So let's try to build a simple login form. It will contain only two fields (email and password).
