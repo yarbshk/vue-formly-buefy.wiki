@@ -17,6 +17,84 @@ The functionality of the plugin conditionally can be divided on three parts:
 2. **Field Wrappers** (Field). Components which wrap another components. Use it when you need to wrap the form components by a parent component with tricky opportunities too often. When the opportunities of the parent component are primitive it's recommended to use the standard wrapper (e.g. `{..., wrapper: '<div class="block"></div>',...}`).
 3. **Plain controls** (Span, Button and Dropdown). This helper components are using as controls of a form field. To better understanding [see example](https://github.com/yarbshk/vue-formly-buefy#examples).
 
+## Basic usage
+So let's try to build a simple login form. It will contain only two fields (email and password).
+
+1. **Initialization.** Above all things put some properties into the $data option of a Vue component and initialize ones:
+```javascript
+{
+  ...,
+  data () {
+    return {
+      form: {},                  // Leave it empty. Used by Formly as storage to keep form state
+      model: {                   // Set initial model values
+        email: '',
+        password: ''
+      },
+      fields: [
+        {
+          key: 'email',          // Same as model key
+          type: 'input'          // Formly type provided by the vue-formly-buefy
+        },
+        {
+          key: 'password',
+          type: 'input'
+        }
+      ]
+    }
+  },
+  ...
+}
+```
+Hm-m, looks like the email and password fields are identical. Check the following step to shape the fields.
+
+2. **Configuration.** All field configuration keeps in a `templateOptions` property. Standard HTML attributes allowed through a `properties` property (NOTE: All keys of the `properties` property should be in kebab kase):
+```javascript
+...
+{
+  key: 'email',
+  type: 'input',
+  templateOptions: {             // Configuration object of the email field
+    properties: {                
+      'placeholder': 'Email',    // Set native input attribute
+      'type': 'email'            // Enable HTML5 email validation
+    }
+  }
+},
+{
+  key: 'password',
+  type: 'input',
+  templateOptions: {             // Configuration object of the password field
+    properties: {
+      'placeholder': 'Password',
+      'type': 'password'         // Hide symbols (e.g. `********`)
+    }
+  }
+}
+...
+```
+3. **Advanced features.** You can set a custom event handler by help of `events` property:
+```javascript
+...
+{
+  key: 'email',
+  type: 'input',
+  templateOptions: {
+    properties: {                
+      'placeholder': 'Email',
+      'type': 'email'            
+    },
+    events: {                    // Events handlers keeper
+      change (value, event) {
+        console.log('New value is: ' + value)
+      }
+    }
+  }
+}
+...
+```
+NOTE: Now event handlers of the `events` property are somewhat stupid. It'll be improved in future releases.
+
 ## The filling: Form controls
 Check which Buefy features are accessible out of the box. **Pay attention** that ALL unsupported Buefy features you can realize via [custom Formly layouts](https://matt-sanders.gitbooks.io/vue-formly/content/v/2.0/how_to_use/advanced_form_layouts.html). 
 
