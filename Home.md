@@ -185,5 +185,5 @@ You already know **where** configuration properties should contain. The followin
 - events: `Object<function>`
 
 #### Reference
-- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#input)
-- [Buefy docs - Input](https://buefy.github.io/#/documentation/input)
+- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#radio)
+- [Buefy docs - Radio](https://buefy.github.io/#/documentation/radio)
