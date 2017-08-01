@@ -165,9 +165,9 @@ You already know **where** configuration properties should contain. The followin
 
 ### Radio
 #### Supported Buefy features
-- [x] Radio (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`).
-- [x] Radio Button.
-- [x] Radio Group.
+- [x] Radio (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`)
+- [x] Radio Button
+- [x] Radio Group
 
 #### Formly types
 - `radio`
@@ -187,3 +187,42 @@ You already know **where** configuration properties should contain. The followin
 #### Reference
 - [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#radio)
 - [Buefy docs - Radio](https://buefy.github.io/#/documentation/radio)
+
+***
+
+### Select
+#### Supported Buefy features
+- [x] Icons
+- [x] Selection
+- [x] Sizes
+
+#### Formly types
+- `select`
+- `select-with-field`
+
+#### API structure
+- options: `Array<string|object>`
+- properties: `Object`
+- events: `Object<function>`
+
+#### Reference
+- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#select)
+- [Buefy docs - Select](https://buefy.github.io/#/documentation/select)
+
+***
+
+### Switch
+#### Supported Buefy features
+- [x] Sizes
+
+#### Formly types
+- `switch`
+
+#### API structure
+- label: `String`
+- properties: `Object`
+- events: `Object<function>`
+
+#### Reference
+- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#switch)
+- [Buefy docs - Switch](https://buefy.github.io/#/documentation/switch)
