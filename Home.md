@@ -112,3 +112,78 @@ You already know **where** configuration properties should contain. The followin
 #### Reference
 - [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#autocomplete)
 - [Buefy docs - Autocomplete](https://buefy.github.io/#/documentation/autocomplete)
+
+***
+
+### Checkbox
+#### Supported Buefy features
+- [x] Checkbox.
+- [x] Checkbox Group (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`).
+
+#### Formly types
+- `checkbox`
+- `checkbox-group`
+
+#### API structure (`checkbox`)
+- label: `String`
+- properties: `Object`
+- events: `Object<function>`
+
+#### API structure (`checkbox-group`)
+- options: `Array<string|object>`
+- childWrapper: `String`
+- properties: `Object`
+- events: `Object<function>`
+
+#### Reference
+- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#checkbox)
+- [Buefy docs - Checkbox](https://buefy.github.io/#/documentation/checkbox)
+
+***
+
+### Input
+#### Supported Buefy features
+- [x] Types & States.
+- [x] Icons.
+- [x] Validation.
+- [x] Password.
+- [x] Sizes.
+
+#### Formly types
+- `input`
+- `input-with-field`
+
+#### API structure
+- properties: `Object`
+- events: `Object<function>`
+
+#### Reference
+- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#input)
+- [Buefy docs - Input](https://buefy.github.io/#/documentation/input)
+
+***
+
+### Radio
+#### Supported Buefy features
+- [x] Radio (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`).
+- [x] Radio Button.
+- [x] Radio Group.
+
+#### Formly types
+- `radio`
+- `radio-button`
+
+#### API structure (`radio`)
+- options: `Array<string|object>`
+- childWrapper: `String`
+- properties: `Object`
+- events: `Object<function>`
+
+#### API structure (`radio-button`)
+- options: `Array<string|object>`
+- properties: `Object`
+- events: `Object<function>`
+
+#### Reference
+- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#input)
+- [Buefy docs - Input](https://buefy.github.io/#/documentation/input)
