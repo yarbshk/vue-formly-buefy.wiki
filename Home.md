@@ -95,10 +95,12 @@ fields: [
 You already know **where** configuration properties should contain. The following step is to explore each plugin component to learn **what** things may contain the configuration object to be able to properly config a form.
 
 ## 1. Form Components
+> You can see the **"Supported Buefy features"** anchor in each form component below. This functionality is all what you need in most cases and can be **easy to implement** with vue-formly-buefy. If you have conceived tricky things it's possible to do through [Formly custom layouts](https://matt-sanders.gitbooks.io/vue-formly/content/v/2.0/how_to_use/advanced_form_layouts.html).
+
 ### Autocomplete
 #### Supported Buefy features
-- [x] Object array.
-- [ ] Async with custom template.
+- [x] Object array
+- [ ] Async with custom template
 
 #### Formly types
 - `autocomplete`
@@ -117,8 +119,8 @@ You already know **where** configuration properties should contain. The followin
 
 ### Checkbox
 #### Supported Buefy features
-- [x] Checkbox.
-- [x] Checkbox Group (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`).
+- [x] Checkbox
+- [x] Checkbox Group (optionally wrap child elements by a custom tag, e.g. `<div class="field"></div>`)
 
 #### Formly types
 - `checkbox`
@@ -143,11 +145,11 @@ You already know **where** configuration properties should contain. The followin
 
 ### Input
 #### Supported Buefy features
-- [x] Types & States.
-- [x] Icons.
-- [x] Validation.
-- [x] Password.
-- [x] Sizes.
+- [x] Types & States
+- [x] Icons
+- [x] Validation
+- [x] Password
+- [x] Sizes
 
 #### Formly types
 - `input`
@@ -226,3 +228,25 @@ You already know **where** configuration properties should contain. The followin
 #### Reference
 - [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#switch)
 - [Buefy docs - Switch](https://buefy.github.io/#/documentation/switch)
+
+## 2. Field Wrappers
+> There are one wrapper - **Field** (only **Autocomplete**, **Input** and **Select** form components can be wrapped by this wrapper). To use wrapper just add a suffix `-with-field` for some Formly type (e.g. `input-with-field`) when registering a form component. [See examples](https://github.com/yarbshk/vue-formly-buefy-examples/) for more explanation.
+
+#### Supported Buefy features
+- [x] Addons
+- [ ] Groups
+- [ ] Combining addons and groups
+
+#### Formly types
+- `*-with-field`
+
+#### API structure
+- wrapper: `Object`
+  - controls: `Object`
+    - before: `Array<PlainControl>`
+    - after: `Array<PlainControl>`
+  - properties: `Object`
+
+#### Reference
+- [Source code](https://github.com/yarbshk/vue-formly-buefy/blob/master/src/components/form/field/Wrapper.vue)
+- [Buefy docs - Field](https://buefy.github.io/#/documentation/field)
