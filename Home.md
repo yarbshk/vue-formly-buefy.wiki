@@ -243,10 +243,12 @@ You already know **where** configuration properties should contain. The followin
 #### API structure
 - wrapper: `Object`
   - controls: `Object`
-    - before: `Array<PlainControl>`
-    - after: `Array<PlainControl>`
+    - before, after: `Array<object>`:
+      - type: `Object`
+      - options: `Object`
   - properties: `Object`
 
 #### Reference
+- [Basic example](https://github.com/yarbshk/vue-formly-buefy#examples)
 - [Source code](https://github.com/yarbshk/vue-formly-buefy/blob/master/src/components/form/field/Wrapper.vue)
 - [Buefy docs - Field](https://buefy.github.io/#/documentation/field)
