@@ -1,1 +1,92 @@
-Welcome to the vue-formly-buefy wiki!
+## Overview
+The plugin consists from the following conditional parts:
+1. **Form Components** (Autocomplete, Checkbox, Input, Radio, Select and Switch). Everything is simple here, it's components which get user input or interact with one by using standard UI form elements.
+2. **Field Wrappers** (Field). Components which wrap another components. Use it when you need to wrap the form components by a parent component with tricky opportunities too often. When the opportunities of the parent component are primitive it's recommended to use the standard wrapper (e.g. `{..., wrapper: '<div class="block"></div>',...}`).
+3. **Plain Controls** (Span, Button and Dropdown). It's used as controls of the form components. To better understanding [see example](https://github.com/yarbshk/vue-formly-buefy#examples).
+
+It's necessary to **understand the purpose** of the foregoing parts to be able to quick setup a form.
+
+## Getting started
+The plugin's API are so simple therefore it's easy to use. To configure a form first of all it's need to config the fields. It should be done with a configuration object for each field:
+```javascript
+...
+fields: [
+  {
+    key: 'email',
+    type: 'input',
+    required: true,
+    wrapper: '<div class="block"></div>',
+    templateOptions: {
+      // Any template configuration properties
+    }
+  }
+]
+```
+
+Whole configuration of the plugin contains in the `templateOptions` property:
+```javascript
+...
+fields: [
+  {
+    ...
+    templateOptions: {
+      // The plugin configuration should be here
+    }
+  }
+]
+```
+The configuration of **the plugin has hierarchical structure**:
+- form components can contain configuration of the field wrappers
+- field wrappers can contain configuration of the plain controls
+
+Look below for detailed description of configuration for each component.
+
+### Form Components
+Configuration of a **form component** contains in the root of the `templateOptions` property:
+```javascript
+...
+fields: [
+  {
+    ...
+    templateOptions: {
+      // Configuration of the form component should be here
+    }
+  }
+]
+```
+
+### Field Wrappers
+Configuration of a **field wrapper** contains in the root of a form component configuration:
+```javascript
+...
+fields: [
+  {
+    ...
+    templateOptions: {
+      ...
+      wrapper: {
+        // Configuration of the field wrapper should be here        
+      }
+    }
+  }
+]
+```
+
+### Plain Controls
+Configuration of a **plain control** contains in the `controls` property of the field wrapper configuration:
+```javascript
+...
+fields: [
+  {
+    ...
+    templateOptions: {
+      ...
+      wrapper: {
+        controls: [
+          // Configuration of the plain control should be here
+        ]
+      }
+    }
+  }
+]
+```
