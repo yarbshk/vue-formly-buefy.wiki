@@ -41,7 +41,7 @@ The configuration of **the plugin has hierarchical structure**:
 
 Look below for detailed description of configuration for each component.
 
-### Form Components
+### 1. Form Components
 Configuration of a **form component** contains in the root of the `templateOptions` property:
 ```javascript
 ...
@@ -55,7 +55,7 @@ fields: [
 ]
 ```
 
-### Field Wrappers
+### 2. Field Wrappers
 Configuration of a **field wrapper** contains in the root of a form component configuration:
 ```javascript
 ...
@@ -72,7 +72,7 @@ fields: [
 ]
 ```
 
-### Plain Controls
+### 3. Plain Controls
 Configuration of a **plain control** contains in the `controls` property of the field wrapper configuration:
 ```javascript
 ...
@@ -90,3 +90,6 @@ fields: [
   }
 ]
 ```
+
+### What's next?
+You already know **where** configuration properties should contain. The following step is to explore each plugin component to learn **what** things may contain the configuration object to be able to properly config a form.
