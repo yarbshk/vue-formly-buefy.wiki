@@ -93,3 +93,22 @@ fields: [
 
 ### What's next?
 You already know **where** configuration properties should contain. The following step is to explore each plugin component to learn **what** things may contain the configuration object to be able to properly config a form.
+
+## 1. Form Components
+### Autocomplete
+#### Supported Buefy features
+- [x] Object array.
+- [ ] Async with custom template.
+
+#### Formly types
+- `autocomplete`
+- `autocomplete-with-field`
+
+#### API structure
+- data: `Array<string|object>`
+- properties: `Object`
+- events: `Object<function>`
+
+#### Reference
+- [Basic example](https://yarbshk.github.io/vue-formly-buefy-examples/#autocomplete)
+- [Buefy docs - Autocomplete](https://buefy.github.io/#/documentation/autocomplete)
