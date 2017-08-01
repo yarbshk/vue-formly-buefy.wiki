@@ -252,3 +252,13 @@ You already know **where** configuration properties should contain. The followin
 - [Basic example](https://github.com/yarbshk/vue-formly-buefy#examples)
 - [Source code](https://github.com/yarbshk/vue-formly-buefy/blob/master/src/components/form/field/Wrapper.vue)
 - [Buefy docs - Field](https://buefy.github.io/#/documentation/field)
+
+## 3. Plain Controls
+> **Use it in simple cases only!** It's recommend to design [custom Formly layout](https://matt-sanders.gitbooks.io/vue-formly/content/v/2.0/how_to_use/advanced_form_layouts.html) if you have a complex control (e.g. tricky dropdown or something similar).
+
+#### Formly types
+- `*-with-field`
+
+#### Reference
+- [Basic example](https://github.com/yarbshk/vue-formly-buefy#examples)
+- [Source code](https://github.com/yarbshk/vue-formly-buefy/tree/master/src/components/general)
