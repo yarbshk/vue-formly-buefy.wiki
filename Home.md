@@ -1,5 +1,3 @@
-# Documentation / Home
-
 ## Overview
 The plugin consists from the following conditional parts:
 1. **Form Components** (Autocomplete, Checkbox, Input, Radio, Select and Switch). Everything is simple here, it's components which get user input or interact with one by using standard UI form elements.
