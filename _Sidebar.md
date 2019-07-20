@@ -1,3 +1,4 @@
+# Table of content
 * Getting started
 * Components
   * Controls
